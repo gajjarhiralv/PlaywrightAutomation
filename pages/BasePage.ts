@@ -9,8 +9,8 @@ export class BasePage{
     async navigate(url:string):Promise<void>{
         await this.page.goto(url);
     }
-    async click(Locator:Locator):Promise<void>{
-        await Locator.click();
+    async click(locator:Locator):Promise<void>{
+        await locator.click();
     }
     async fill(locator:Locator,value:string):Promise<void>{
         await locator.fill(value);
